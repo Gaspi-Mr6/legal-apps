@@ -8,19 +8,29 @@ const APPS = [
     tagline: "Dibuja y adivina en equipo",
     desc: "El juego de dibujar y reír sin parar: tira el dado, dibuja la palabra y que tu equipo la adivine antes de que acabe el tiempo. Multijugador online, en 12 idiomas.",
     icon: { type: "img", src: "assets/sketchboom.svg", alt: "Sketchboom" },
-    status: "publicado", // "publicado" | "desarrollo"
+    status: "publicado", // "publicado" | "proximamente" | "desarrollo"
     playUrl: null,       // pega aquí el enlace de Google Play cuando exista
     legalUrl: "sketchboom/privacy-policy.html",
   },
   {
-    id: "ccifra",
-    name: "CIFRA",
-    tagline: "Concurso de letras",
-    desc: "Quiz de palabras letra a letra: una definición por cada letra, acierta la palabra exacta y completa el círculo sin fallar.",
-    icon: { type: "letter", letter: "C", bg: "linear-gradient(135deg,#0ea5e9,#6366f1)" },
-    status: "desarrollo",
-    playUrl: null,
+    id: "atrapalabras",
+    name: "Atrapalabras",
+    tagline: "Lee la pista y atrapa la palabra",
+    desc: "Un juego de palabras de la A a la Z: cada letra esconde una palabra y tú la descubres con su definición. Con partida nueva cada día y duelos en línea.",
+    icon: { type: "img", src: "assets/atrapalabras.png", alt: "Atrapalabras" },
+    status: "publicado",
+    playUrl: "https://play.google.com/store/apps/details?id=com.cifra.game",
     legalUrl: "cifra/privacy-policy.html",
+  },
+  {
+    id: "flechazos",
+    name: "Flechazos",
+    tagline: "A por el hueso",
+    desc: "Un perro, un hueso y un pequeño problema: no sabe girar. Tú pones las flechas y él pone las patas. Puzles en 8 mundos, entre zorros, tiburones y láseres.",
+    icon: { type: "img", src: "assets/flechazos.png", alt: "Flechazos" },
+    status: "proximamente", // al publicarse: "publicado" y playUrl con ?id=com.mr6.flechazos
+    playUrl: null,
+    legalUrl: "flechazos/privacy-policy.html",
   },
   {
     id: "encadenados",
@@ -34,7 +44,7 @@ const APPS = [
   },
 ];
 
-const STATUS_LABEL = { publicado: "Publicado", desarrollo: "En desarrollo" };
+const STATUS_LABEL = { publicado: "Publicado", proximamente: "Próximamente", desarrollo: "En desarrollo" };
 
 function iconHtml(app) {
   if (app.icon.type === "img") {
