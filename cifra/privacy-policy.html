@@ -1,41 +1,46 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CIFRA — Política de privacidad</title>
+<title>Política de privacidad · Atrapalabras</title>
 <style>
-  body { font-family: system-ui, -apple-system, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px 64px; color: #222; line-height: 1.6; }
-  h1 { font-size: 1.6rem; } h2 { font-size: 1.15rem; margin-top: 1.8em; }
-  a { color: #007AFF; }
+*{box-sizing:border-box}body{margin:0;background:#f6faf8;color:#193634;font:1.04rem/1.65 system-ui,sans-serif;overflow-wrap:anywhere}
+main{max-width:45rem;margin:auto;padding:2rem clamp(1.2rem,4vw,2.4rem) 4rem}
+header{font-weight:750;color:#12654e;border-bottom:2px solid #cfe3da;padding-bottom:1rem}
+h1,h2{line-height:1.2;letter-spacing:-.025em}h1{font-size:clamp(1.9rem,6vw,2.65rem);margin-bottom:.5rem}h2{font-size:1.32rem;margin-top:2rem}
+a{color:#00634c;text-underline-offset:.2em}li{margin:.65rem 0}ol{padding-left:1.4rem}
+aside{background:#e2f2e9;border-radius:1rem;padding:1.15rem;margin:1.5rem 0}
+footer{margin-top:2.5rem;border-top:1px solid #cfe3da;padding-top:1rem;font-size:.93rem}
 </style>
 </head>
-<body>
-<p><a href="../index.html">← MR6</a></p>
-<h1>🔤 CIFRA — Política de privacidad</h1>
-<p><em>En vigor desde: 19 de octubre de 2026 · Desarrollador: Gaspar Mora Rico</em></p>
-
-<h2>1. Qué datos se usan</h2>
-<ul>
-  <li><strong>Apodo:</strong> lo eliges tú al jugar. Se usa para mostrar tu nombre en el ranking.</li>
-  <li><strong>Estadísticas de juego</strong> (puntos, rachas, aciertos, partidas): se guardan con tu cuenta (Google Sign-In) o con un identificador anónimo del dispositivo.</li>
-  <li><strong>Preferencias</strong> (idioma, sonido): solo en tu aparato.</li>
-</ul>
-<p>La app solo pide permiso de Internet. No recoge ubicación, contactos, cámara ni micrófono.</p>
-
-<h2>2. Para qué</h2>
-<p>Solo para que el juego funcione: guardar tu progreso, mostrar rankings diarios y sincronizar tu cuenta entre dispositivos. Sin publicidad ni venta de datos.</p>
-
-<h2>3. Dónde están</h2>
-<p>En Supabase (estadísticas y cuenta). Todo viaja cifrado (HTTPS).</p>
-
-<h2>4. Menores</h2>
-<p>El juego no está dirigido a menores de 13 años sin supervisión.</p>
-
-<h2>5. Tus derechos y borrado</h2>
-<p>Puedes pedir el borrado de tus datos cuando quieras escribiendo a <a href="mailto:gaspimr6@gmail.com">gaspimr6@gmail.com</a>. Los datos de tu aparato se borran desinstalando la app.</p>
-
-<h2>6. Contacto</h2>
-<p>gaspimr6@gmail.com</p>
-</body>
-</html>
+<body><main>
+<header>MR6 &nbsp; / &nbsp; Atrapalabras</header>
+<h1>Política de privacidad</h1>
+<p>Gaspar Mora Rico (MR6) es el responsable del tratamiento de tus datos en Atrapalabras. Puedes escribirle a <a href="mailto:gaspimr6@gmail.com">gaspimr6@gmail.com</a>.</p>
+<aside>Jugar como invitado también implica enviar datos. Al terminar el modo Clásico con conexión, tu resultado puede aparecer en la clasificación con un alias numerado, como «Cazaletras 4821».</aside>
+<h2>Qué datos usamos y para qué</h2>
+<p><strong>En tu dispositivo.</strong> Guardamos preferencias, progreso, partidas y, si accedes con Google, la sesión. Si activas recordatorios, se programan en el dispositivo. Puedes desactivarlos en los ajustes de notificaciones.</p>
+<p><strong>Retos diarios e invitados.</strong> Para controlar los intentos en Clásico y Relámpago, enviamos a Supabase la fecha, el modo, un identificador de dispositivo y, si has iniciado sesión, tu identificador de cuenta. En Android se calcula un código a partir del identificador de Android. Puede seguir siendo el mismo tras reinstalar el juego. Si no está disponible, se genera un código local. En Clásico, vinculamos el número de invitado con ese código y registramos aciertos, errores, palabras omitidas y tiempo.</p>
+<p><strong>Partidas con cuenta.</strong> Sincronizamos apodo, puntuaciones, tiempo, idioma, modo, estadísticas, logros, cromos, monedas virtuales, objetos y avatar. Podemos guardar las palabras del reto, sus letras, dificultad y resultado para calcular estadísticas. Al iniciar sesión, las partidas previas como invitado pueden incorporarse a la cuenta.</p>
+<h2>Qué pueden ver otras personas</h2>
+<p>Tu apodo, avatar, posición y resultados pueden aparecer en las clasificaciones. Si todavía no tienes apodo, el juego puede usar tu nombre de Google. Revisa el nombre que aparece en tu perfil antes de participar.</p>
+<p>Para gestionar amistades, invitaciones y duelos, usamos tu código de amigo, solicitudes, relaciones entre jugadores, estado de conexión y disponibilidad. Otros jugadores pueden ver tu perfil y estado en la sala. En un duelo, tu rival recibe información sobre tu progreso y resultado.</p>
+<p><strong>Contacto.</strong> Si utilizas el formulario, Formspree nos entrega el nombre que escribas, el mensaje y, si lo incluyes, el correo. Evita enviar información sensible.</p>
+<h2>Acceso con Google y proveedores</h2>
+<p>Si eliges iniciar sesión con Google, Google proporciona a Supabase tu identificador de cuenta, correo y los datos de perfil autorizados, que pueden incluir el nombre y la foto. No recibimos tu contraseña de Google. Supabase gestiona la autenticación, el almacenamiento y las funciones sociales y de clasificación.</p>
+<p>Los datos viajan cifrados mediante HTTPS o conexiones seguras equivalentes. Los proveedores pueden registrar la dirección IP, las fechas de conexión y los errores para proteger el servicio y resolver incidencias. No vendemos tus datos ni los utilizamos para publicidad.</p>
+<p>Estos servicios pueden tratar datos fuera del Espacio Económico Europeo. Consulta las condiciones y garantías aplicables de <a href="https://policies.google.com/privacy/frameworks?hl=es">Google</a>, <a href="https://formspree.io/legal/privacy-policy/">Formspree</a> y <a href="https://supabase.com/legal/dpa">Supabase</a>. Puedes solicitarnos información sobre las garantías aplicables por correo.</p>
+<h2>Por qué podemos utilizar los datos</h2>
+<p>Tratamos los datos necesarios para prestar las funciones que solicitas en ejecución del contrato de uso del juego. Nos basamos en nuestro interés legítimo para prevenir trampas, proteger el servicio y responder a consultas de soporte. Atendemos las solicitudes de protección de datos para cumplir nuestras obligaciones legales.</p>
+<h2>Menores y familias</h2>
+<p>Si eres menor, revisa estas opciones con tu madre, padre o tutor. Evita poner tu nombre completo, colegio, teléfono o dirección en el apodo. Revisa tu nombre de perfil antes de jugar con otras personas y comparte tu código de amigo solo con personas de confianza.</p>
+<p>En España, cuando el tratamiento se basa en el consentimiento y el menor tiene menos de 14 años, debe prestarlo quien ejerza la patria potestad o tutela. Si eres su representante y quieres consultar o borrar datos, escríbenos a <a href="mailto:gaspimr6@gmail.com">gaspimr6@gmail.com</a>.</p>
+<h2>Cuánto tiempo conservamos los datos</h2>
+<p>Puedes borrar los datos locales desde los ajustes del dispositivo. El perfil, las partidas y los resultados en línea se conservan mientras sean necesarios para mantener tu progreso, tus relaciones de amistad y las clasificaciones o hasta que solicites su eliminación. Los registros de participación permiten comprobar los límites diarios y reconocer las partidas de invitado. Se conservan mientras sean necesarios para esas funciones.</p>
+<p>Conservamos las consultas mientras las gestionamos y, cuando sea necesario, durante los plazos legales para atender reclamaciones. Los registros técnicos y las copias de seguridad siguen los ciclos de conservación de cada proveedor.</p>
+<h2>Tus derechos</h2>
+<p>Escribe a <a href="mailto:gaspimr6@gmail.com">gaspimr6@gmail.com</a> para acceder a tus datos, corregirlos, solicitar su eliminación, limitar su uso, oponerte al tratamiento o pedir la portabilidad cuando corresponda. Si diste tu consentimiento, puedes retirarlo sin afectar al tratamiento anterior. También puedes reclamar ante la <a href="https://www.aepd.es/">Agencia Española de Protección de Datos</a>.</p>
+<aside><a href="borrar-datos.html"><strong>Solicitar la eliminación de tu cuenta y tus datos</strong></a></aside>
+<footer>Gaspar Mora Rico (MR6) · <a href="mailto:gaspimr6@gmail.com">gaspimr6@gmail.com</a><br>Actualizado el 1 de enero de 2027</footer>
+</main></body></html>
